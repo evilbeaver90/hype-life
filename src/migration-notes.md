@@ -1,0 +1,2 @@
+# 2.2 migration staging
+The existing engine and production entry remain unchanged until a verified build is available. The Phaser scene and Zustand bridge are initial modules, not a complete migration. Existing save key: hype-life-alpha1. Next: expose typed engine commands, migrate each screen, add IndexedDB backup and validate old saves, then deploy Vite build via Pages. No release claim until WebKit tests pass.
